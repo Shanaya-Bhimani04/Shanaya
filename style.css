@@ -1,0 +1,28 @@
+body { 
+background: linear-gradient(rgb(241, 36, 125), rgb(255, 0, 136)) ;
+background-attachment: fixed ;
+}
+.box{
+    width: 500px;
+    height: 150px;
+    font-size: 8em;
+    text-align: center;
+    border-radius: 15px;
+    
+}
+#box1{
+    background-color: rgb(255, 73, 164);
+}
+#box2{
+    background-color: rgb(231, 231, 185);
+}
+#box3{
+    background-color: rgb(230, 205, 230);
+}
+#box4{
+    background-color:rgb(255, 125, 190);
+}
+.container {
+    display: flex;
+    gap: 50px;
+}
